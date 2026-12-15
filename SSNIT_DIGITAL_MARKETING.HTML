@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Marketing Growth Hub</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#f3f6fb;color:#18243a}
+header{background:#123b68;color:white;padding:22px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header h1{margin:0;font-size:25px} nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{padding:55px 8%;background:linear-gradient(120deg,#123b68,#1976a8);color:white}
+.hero h2{font-size:36px;margin:0 0 15px}.hero p{max-width:600px;line-height:1.6}
+.btn{display:inline-block;background:#ffb703;color:#18243a;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:10px}
+.container{padding:35px 8%}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.card{background:white;padding:22px;border-radius:10px;box-shadow:0 3px 12px #00000010}.card h3{color:#1976a8;margin-top:0}
+.stats{font-size:28px;font-weight:bold;color:#123b68}
+form{max-width:500px;background:white;padding:22px;border-radius:10px;box-shadow:0 3px 12px #00000010}
+input,select{width:100%;padding:12px;margin:9px 0;border:1px solid #ccd5e0;border-radius:5px}
+button{background:#123b68;color:white;border:0;padding:12px 18px;border-radius:5px;cursor:pointer}
+footer{text-align:center;background:#123b68;color:white;padding:18px}
+</style>
+</head>
+<body>
+<header><h1>SSNIT Digital Growth Hub</h1><nav><a href="#services">Services</a><a href="#campaigns">Campaigns</a><a href="#contact">Contact</a></nav></header>
+<section class="hero">
+<h2>Grow Your Business Online</h2>
+<p>A simple digital marketing concept to help SSNIT reach more customers, improve online visibility, and collect new customer enquiries.</p>
+<a class="btn" href="#contact">Get a Free Marketing Consultation</a>
+</section>
+<section class="container" id="services">
+<h2>Our Digital Marketing Services</h2><div class="cards">
+<div class="card"><h3>Social Media</h3><p>Build brand awareness through Facebook, Instagram and LinkedIn.</p></div>
+<div class="card"><h3>SEO</h3><p>Help customers find the company through Google search.</p></div>
+<div class="card"><h3>Content Marketing</h3><p>Share useful posts, videos and customer success stories.</p></div>
+<div class="card"><h3>Lead Generation</h3><p>Turn website visitors into customer enquiries.</p></div>
+</div></section>
+<section class="container" id="campaigns"><h2>Campaign Performance (Sample Demo)</h2><div class="cards">
+<div class="card"><p>Website Visitors</p><div class="stats">1,250</div><small>Sample monthly figure</small></div>
+<div class="card"><p>New Enquiries</p><div class="stats">85</div><small>Sample monthly figure</small></div>
+<div class="card"><p>Social Engagement</p><div class="stats">620</div><small>Sample monthly figure</small></div>
+</div><p><em>These are demo numbers only, not actual company data.</em></p></section>
+<section class="container" id="contact"><h2>Request a Marketing Consultation</h2>
+<form onsubmit="sendLead(event)"><label>Your Name</label><input id="name" required placeholder="Enter your name">
+<label>Email Address</label><input id="email" type="email" required placeholder="Enter your email">
+<label>Business Need</label><select id="need"><option>Social Media Marketing</option><option>SEO</option><option>Website Development</option><option>Lead Generation</option></select>
+<button type="submit">Submit Enquiry</button><p id="message"></p></form>
+</section>
+<footer>SSNIT Digital Growth Hub | Student Mini Project Demo</footer>
+<script>
+function sendLead(e){e.preventDefault();let n=document.getElementById('name').value;
+document.getElementById('message').innerText='Thank you, '+n+'! Your demo enquiry has been received.';
+}
+</script>
+</body></html>
